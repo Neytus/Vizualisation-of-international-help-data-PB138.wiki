@@ -8,7 +8,10 @@ Vytvořte webovou aplikaci pro vizualizaci údajů o mezinárodní pomoci Světo
     * team leader
     * XML developer 
 * Lukáš Dolniak
+    * backend developer
 * Lukáš Kakos
+    * frontend developer 
 * Dominik Mlynka
+    * XML developer 
 
 
