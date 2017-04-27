@@ -1,7 +1,9 @@
 # Vizualisation of International Help Data 
 
-## Project Description
-Vytvořte webovou aplikaci pro vizualizaci údajů o mezinárodní pomoci Světové banky (http://www.iatiregistry.org/publisher/worldbank) a UNDP (http://www.iatiregistry.org/publisher/undp). Zobrazte vhodným způsobem na mapě pomoc pro jednotlivé země (absolutní a přepočtenou podle počtu obyvatel), srovnání pomoci dvou organizací, filtrování podle let
+## Project Goal 
+Creation of a web application to visualize World Bank International Assistance data (http://www.iatiregistry.org/publisher/worldbank) and UNDP (http://www.iatiregistry.org/publisher/undp). To show country-by-country assistance in the appropriate way (absolute and per capita), comparison of assistance from two organizations, filtering by years.
+
+## Development description
 
 ## Team:
 * Juraj Bielik
