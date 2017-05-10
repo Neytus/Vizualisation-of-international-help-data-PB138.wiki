@@ -8,11 +8,12 @@ Creation of a web application to visualize World Bank International Assistance d
 ## Team:
 * Juraj Bielik
     * team leader
-    * XML developer 
+    * XML developer
+    * GitHub specialist 
 * Lukáš Dolniak
-    * backend developer
+    * backend developer - C#
 * Lukáš Kakos
-    * frontend developer 
+    * frontend developer - JavaScript
 * Dominik Mlynka
     * XML developer 
 
