@@ -7,12 +7,10 @@ Creation of a web application to visualize World Bank International Assistance d
 ## Development description
 
 The project has been developed in the following stages:
-1 
-
-2 
-
-3
-
+1. In order to start, it was necessary to analyze the aforementioned web pages and the relevant data content in XML files. 
+As a part of the project's backend, which has been written in C#, methods to download all the webpage links and the following data have been created. 
+2. As a next step, 
+3.
 
 ## Team:
 * Juraj Bielik
