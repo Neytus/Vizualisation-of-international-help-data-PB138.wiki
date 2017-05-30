@@ -22,9 +22,9 @@ As a part of the project's backend, which has been written in C#, methods to dow
     * team leader
     * XML developer
 * Lukáš Dolniak
-    * backend developer - C#
+    * backend developer
 * Lukáš Kakos
-    * frontend developer - JavaScript
+    * frontend developer
 * Dominik Mlynka
     * XML developer 
 
