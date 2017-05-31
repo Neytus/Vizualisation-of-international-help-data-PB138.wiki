@@ -30,11 +30,15 @@ The zipped release folder contains 2 folders: app and web.
 * Juraj Bielik
     * team leader
     * XML developer
+    * [final report](https://github.com/Neytus/Vizualisation-of-international-help-data-PB138/blob/master/Reports/final_report(J.Bielik).pdf)
 * Lukáš Dolniak
     * backend developer
+    * [final report](https://github.com/Neytus/Vizualisation-of-international-help-data-PB138/blob/master/Reports/final_report(L.Dolniak).pdf)
 * Lukáš Kakos
     * frontend developer
+    * [final report](https://github.com/Neytus/Vizualisation-of-international-help-data-PB138/blob/master/Reports/final_report(L.Kakos).pdf)
 * Dominik Mlynka
     * XML developer 
+    * [final report](https://github.com/Neytus/Vizualisation-of-international-help-data-PB138/blob/master/Reports/final_report_(D.Mlynka).pdf)
 
 
